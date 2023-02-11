@@ -20,3 +20,9 @@ domains: {
         DEV_BASE_URL: '' // Expected values: domain where the API is deployed, ex: http://dev.pacbot.com/api here
     }
 ```
+
+### Optional
+* _Google Analytics Key:_ Provide your measurement ID to use Google Analytics
+```
+gaKey: 'G-XXXXXXXXXX'
+```
