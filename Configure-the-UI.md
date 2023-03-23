@@ -30,7 +30,7 @@ gaKey: 'G-XXXXXXXXXX'
 ```js
 notifications: {
     url: '', // Expected values: AppSync GraphQL endpoint URL, ex: https://<app-id>.appsync-api.<region>.amazonaws.com/graphql
-    region: '' // Expected values: AWS AppSync region, ex: us-east-1
-    apiKey: '' // Exptected values: AWS AppSync API key, ex: da2-xxxxxxxxxxxxxxxxxxxxxxxxxx
+    region: '', // Expected values: AWS AppSync region, ex: us-east-1
+    apiKey: '', // Exptected values: AWS AppSync API key, ex: da2-xxxxxxxxxxxxxxxxxxxxxxxxxx
 }
 ```
